@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 25565,
-    "version": "1.21.1"
+    "ip": "Blazesmp-T4GD.aternos.me",
+    "port": 59543,
+    "version": "26.3"
   },
   "position": {
     "enabled": true,
